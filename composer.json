@@ -1,5 +1,5 @@
 {
-    "name": "kniebes/search-excerpt,
+    "name": "kniebes/search-excerpt",
     "description": "Extract an excerpt from a string surrounding a substring",
     "type": "library",
     "autoload": {
