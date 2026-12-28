@@ -10,8 +10,12 @@
     "authors": [
         {
             "name": "Markus Kniebes",
-            "email": "m@knieb.es"
+            "email": "m@kniebes.to"
         }
     ],
-    "require": {}
+    "require": {
+        "php": ">=8.3",
+        "ext-intl": "*",
+        "ext-mbstring": "*"
+    }
 }
