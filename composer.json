@@ -1,0 +1,17 @@
+{
+    "name": "kniebes/search-excerpt,
+    "description": "Extract an excerpt from a string surrounding a substring",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Kniebes\\SearchExcerpt\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Markus Kniebes",
+            "email": "m@knieb.es"
+        }
+    ],
+    "require": {}
+}
